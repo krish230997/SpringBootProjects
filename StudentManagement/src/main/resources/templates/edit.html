@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+<form method="post" th:action="@{/updateStudent}"  th:object="${obj}">
+<input type="hidden" name="id" th:value="${obj.id}"/>
+Name <input type="text" name="name" th:value="${obj.name}"/><br/><br/>
+Email <input type="text" name="email" th:value="${obj.email}"  /><br/><br/>
+Branch <select name="dept" id="">
+     <option>COMP</option>
+     <option>MECH</option>
+     <option>CIVIL</option>
+     <option>IT</option>
+     </select><br/><br/>
+<input type="submit" value="Update"/>
+</form>
+
+</body>
+</html>
